@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SIH-DisasterManagement
 
 This project aims to create a comprehensive disaster management system, consisting of an offline app, a website, and a chatbot.
@@ -21,3 +22,6 @@ Future Plans -> We plan to add the following features to the project in the futu
 - Forums where people can ask for and offer help during times of adversity
 
 In conclusion This project aims to provide a comprehensive disaster management system that can be used to help people stay safe and informed during natural disasters.
+=======
+# DisasterManagement_platform
+>>>>>>> a67a348376c2de9b9eedd885fd8bbaaaf6671fa6
